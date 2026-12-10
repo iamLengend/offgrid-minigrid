@@ -1,0 +1,15 @@
+name: offgrid
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - matplotlib
+  - pyyaml
+  - pvlib
+  - pip
+  - pip:
+      - pypsa
+      - highspy        # free open-source solver, so anyone can rerun your results
+      - rampdemand     # stochastic load profiles for off-grid communities
