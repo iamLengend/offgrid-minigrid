@@ -1,0 +1,21 @@
+# Central settings for the whole project.
+# Every script reads this file, so changing the site or a cost here
+# changes the whole analysis. No numbers hard-coded in scripts.
+
+site:
+  name: "Kavaratti, Lakshadweep"   # change to your chosen site
+  lat: 10.566
+  lon: 72.642
+
+weather:
+  source: "PVGIS-ERA5"   # global coverage; SARAH databases don't cover all regions
+  start_year: 2019
+  end_year: 2019         # start with one year; extend to multi-year later
+  pv_tilt: 10            # degrees, low tilt near the equator
+  pv_azimuth: 180        # pvlib convention: 180 = facing south (pvlib converts it for PVGIS)
+  pv_system_loss: 14     # % (cables, inverter, soiling)
+
+paths:
+  raw: "data/raw"
+  processed: "data/processed"
+  results: "results"
