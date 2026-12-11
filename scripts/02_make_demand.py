@@ -11,8 +11,8 @@ weather = pd.read_csv(ROOT / "data/processed/pv_profile.csv", index_col=0, parse
 temp = weather["temp_air"].values
 # assumption of a typical day
 #                 0h    1h    2h    3h    4h    5h    6h    7h    8h    9h   10h   11h
-daily_shape = [0.40, 0.40, 0.40, 0.44, 0.44, 0.54, 0.55, 0.70, 0.70, 0.73, 0.70, 0.70,
-               0.7, 0.7, 0.7, 0.74, 0.75, 0.72, 1.00, 1.00, 1.00, 0.90, 1.00, 0.70]
+daily_shape = [0.40, 0.40, 0.40, 0.44, 0.44, 0.54, 0.55, 0.7, 0.70, 0.73, 0.70, 0.70,
+               0.7, 0.7, 0.7, 0.74, 0.75, 0.72,  1.00, 1.00, 0.95, 0.88, 0.78, 0.60]
 #                12h   13h   14h   15h   16h   17h   18h   19h   20h   21h   22h   23h
 
 local_hour = weather.index.tz_convert(d["timezone"]).hour
