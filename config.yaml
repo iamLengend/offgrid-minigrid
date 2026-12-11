@@ -19,3 +19,9 @@ paths:
   raw: "data/raw"
   processed: "data/processed"
   results: "results"
+  
+demand:
+  annual_mwh: 11000        # ASSUMPTION: Lakshadweep total 63.74 MU (JERC Tariff Order 2025, FY 2023-24)
+                           # x Kavaratti population share ~17% (Census 2011)
+  temp_sensitivity: 0.03   # ASSUMPTION: +3% demand per degC above mean (cooling load)
+  timezone: "Asia/Kolkata" # daily shape is in local time, weather data is in UTC
